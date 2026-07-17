@@ -1,0 +1,18 @@
+# Secretos / entorno
+.env
+.env.*
+
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
